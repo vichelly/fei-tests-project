@@ -1,0 +1,19 @@
+[tool.cosmic-ray]
+# 1. Os 3 módulos que vamos "sabotar"
+module-paths = [
+    "app/services/task_service.py",
+    "app/api/v1/endpoints.py",
+    "app/main.py"
+]
+
+# 2. Como rodar seus testes
+test-command = "pytest -x"
+
+# 3. Timeout (obrigatório, em segundos)
+timeout = 30.0
+
+# 4. Operadores excluídos (para acelerar)
+excluded-operators = [
+    "core/NumberReplacer",
+    "core/StringReplacer",
+]
