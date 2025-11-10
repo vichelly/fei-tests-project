@@ -36,7 +36,6 @@ Abra o `psql` ou Dbeaver e rode os seguintes comandos:
 CREATE DATABASE todo_db;
 CREATE DATABASE todo_test_db;
 ```
-
 2. Arquivo de Configuração
 
 O projeto usa um arquivo .env para gerenciar as credenciais. Certifique-se de que o arquivo .env na raiz do projeto está com os dados corretos de conexão com o seu PostgreSQL local.
@@ -120,3 +119,6 @@ Ver o relatório no terminal:
 PowerShell
 
 cosmic-ray report session.sqlite
+
+
+O Gemini pode cometer erros. Por isso, é bom checar as respostas.
